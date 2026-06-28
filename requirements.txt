@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+flask
+web: python main.py
+
